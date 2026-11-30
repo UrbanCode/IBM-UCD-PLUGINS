@@ -5298,11 +5298,11 @@
         {
             "id": "com.ibm.ucd.plugin.zos",
             "name": "zOS Utility",
-            "version": "111.1195070",
+            "version": "112.1195389",
             "pluginType": "Automation",
             "description": "The zOS Utility plug-in includes steps related to deployment activities for zOS.",
-            "url": "https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zos-deploy/devops-deploy-zos-deploy-111.1195070.zip",
-            "releaseNote": "Removed Apache Commons Codec library: Addresses CVE-2026-124077 and CVE-2026-119078.\n            Fixed DT507734 - Failed to create file issue for multi dataset deployment",
+            "url": "https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zos-deploy/devops-deploy-zos-deploy-112.1195389.zip",
+            "releaseNote": "New plugin step to check if version artifacts are deployed to target",
             "documentationLink": "https://urbancode.github.io/IBM-UCx-PLUGIN-DOCS/UCD/zos-deploy/",
             "steps": [
                 {
@@ -5388,6 +5388,10 @@
                 {
                     "name": "Create Sub-Version from Version for External Repository",
                     "description": "Creates a sub-version from an existing version for an external repository"
+                },
+                {
+                    "name": "Is Version Artifacts Deployed To Target",
+                    "description": "Check if the artifacts of a version are deployed to a target environment. The step sets the output property deployed to true or false based on the result."
                 }
             ]
         },
