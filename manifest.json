@@ -1704,11 +1704,11 @@
         {
             "id": "com.urbancode.air.plugin.uDeployApplication",
             "name": "UrbanCode Deploy Applications",
-            "version": "91.1194960",
+            "version": "92.1195393",
             "pluginType": "Automation",
             "description": "Plugin for creating and managing UrbanCode Deploy applications.",
-            "url": "https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/uDeploy-Application/devops-deploy-uDeploy-Application-91.1194960.zip",
-            "releaseNote": "Update Apache Commons Codec to 1.23.0: Addresses CVE-2026-124077 and CVE-2026-119078.",
+            "url": "https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/uDeploy-Application/devops-deploy-uDeploy-Application-92.1195393.zip",
+            "releaseNote": "DT508810 - Fix groovy lambda compatibility.",
             "documentationLink": "https://urbancode.github.io/IBM-UCx-PLUGIN-DOCS/UCD/uDeploy-Application/",
             "steps": [
                 {
