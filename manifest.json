@@ -5590,6 +5590,22 @@
                     "description": "Start a job on IBM DevOps Test Hub."
                 }
             ]
+        },
+        {
+            "id": "com.urbancode.air.plugin.Powershell",
+            "name": "Powershell",
+            "version": "4.1195532",
+            "pluginType": "Automation",
+            "description": "The PowerShell plugin is an automation based plugin that provides steps for executing user-defined PowerShell scripts.",
+            "url": "https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/Powershell/devops-deploy-Powershell-4.1195532.zip",
+            "releaseNote": "Groovy 3 compatibility",
+            "documentationLink": "",
+            "steps": [
+                {
+                    "name": "Run PowerShell Script",
+                    "description": "Execute a PowerShell script"
+                }
+            ]
         }
     ]
 }
