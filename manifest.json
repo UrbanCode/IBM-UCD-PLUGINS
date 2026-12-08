@@ -5594,11 +5594,11 @@
         {
             "id": "com.urbancode.air.plugin.Powershell",
             "name": "Powershell",
-            "version": "4.1195532",
+            "version": "5.1195647",
             "pluginType": "Automation",
             "description": "The PowerShell plugin is an automation based plugin that provides steps for executing user-defined PowerShell scripts.",
-            "url": "https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/Powershell/devops-deploy-Powershell-4.1195532.zip",
-            "releaseNote": "Groovy 3 compatibility",
+            "url": "https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/Powershell/devops-deploy-Powershell-5.1195647.zip",
+            "releaseNote": "Update third-party libraries to address security vulnerabilities:\n      Apache log4j 2.26.1 (replaces log4j 1.2).",
             "documentationLink": "",
             "steps": [
                 {
