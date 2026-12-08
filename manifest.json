@@ -5298,11 +5298,11 @@
         {
             "id": "com.ibm.ucd.plugin.zos",
             "name": "zOS Utility",
-            "version": "112.1195646",
+            "version": "112.1195653",
             "pluginType": "Automation",
             "description": "The zOS Utility plug-in includes steps related to deployment activities for zOS.",
-            "url": "https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zos-deploy/devops-deploy-zos-deploy-112.1195646.zip",
-            "releaseNote": "New plugin step to check if version artifacts are deployed to target\n            Skip risky rollback check if rollback version is last deployed version\n            Fixed issue with moving Backup Dataset Properties XML file during backup",
+            "url": "https://raw.githubusercontent.com/UrbanCode/IBM-UCD-PLUGINS/main/files/zos-deploy/devops-deploy-zos-deploy-112.1195653.zip",
+            "releaseNote": "New plugin step to check if version artifacts are deployed to target\n            Skip risky rollback check if rollback version is last deployed version\n            Fixed issue with moving Backup Dataset Properties XML file during backup\n            Fixed redeployment failure for incremental version with container filters",
             "documentationLink": "https://urbancode.github.io/IBM-UCx-PLUGIN-DOCS/UCD/zos-deploy/",
             "steps": [
                 {
